@@ -14,7 +14,7 @@ local myBetterTable = BetterTableModule:new(myTable)
 **returns** [BetterTable](https://github.com/AngryPlaayer/BetterTables/wiki/BetterTable)
 ***
 # BetterTablesModule:getBetterTables()
-returns all BetterTables that were created in that server
+returns all BetterTables that were created in that server inside of a BetterTable
 ```lua
 local BetterTables = BetterTablesModule:getBetterTables()
 for i,v in pairs(BetterTables) do --So on
