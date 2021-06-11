@@ -48,7 +48,7 @@ Used for many functions and other uses
 ### is
 the enum for specifying whether an object is a BetterTable
 ```lua
-if randomThing.is == BetterTablesModule.enums.misc.is then
+if randomThing.is == BetterTablesModule.enum.misc.is then
    print("This is a BetterTable object")
 end
 ```
