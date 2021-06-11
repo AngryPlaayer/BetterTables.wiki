@@ -24,7 +24,7 @@ print(PlayersOlderThanAMonth) --> Table of players who's accounts are older than
 **returns** `table`
 ***
 ### .add(value,index*,overwrite*)
-Adds the value to the table, with or without an index (defaults to the length of the array minus 1). Overwrite function is either the [overwrite enum](https://github.com/AngryPlaayer/BetterTables/wiki/Enums#overwrite) or nil (defaults to not overwrite).
+Adds the value to the table, with or without an index (defaults to the length of the array minus 1). Overwrite is either the [overwrite enum](https://github.com/AngryPlaayer/BetterTables/wiki/Enums#overwrite) or nil (defaults to not overwrite).
 ```lua
 BetterTable.add({"red","green","blue"},"Data")
 ```
