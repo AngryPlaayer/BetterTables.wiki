@@ -120,7 +120,7 @@ Takes another BetterTable object and merges each other's arrays. Takes an [overw
 local MergedBetterTable = BetterTable.merge(BetterTable2,BetterTablesModule.enum.adding.overwrite)
 MergedBetterTable.print()
 ```
-**returns** `BetterTable`
+**returns** [BetterTable](https://github.com/AngryPlaayer/BetterTables/wiki/BetterTable)
 ***
 ### .help()
 Prints and returns a string of BetterTable functions
