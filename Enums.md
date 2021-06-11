@@ -11,13 +11,13 @@ enum that represents the event where data is added from the BetterTable array us
 ```lua
 BetterTable.on(BetterTablesModule.enum.events.dataAdded, function()) --So on
 ```
-# Merging
-Used for the `BetterTable.merge` function
+# Adding
+Used for functions that add data to the table
 ***
 ### overwrite
 enum that specifies whether old BetterTable data should be overwritten when merging
 ```lua
-local mergedTable = BetterTable.merge(BetterTable2,BetterTablesModule.enum.merging.overwrite)
+local mergedTable = BetterTable.merge(BetterTable2,BetterTablesModule.enum.adding.overwrite)
 ```
 # Sorting
 Used for the `BetterTable.sort` function
