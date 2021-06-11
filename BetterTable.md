@@ -6,7 +6,7 @@
 ### .find(function)
 Finds an item in the array that satisfies the function.
 ```lua
-local Coins = BetterTable.find(function(Value,Index)
+local Coins,Index = BetterTable.find(function(Value,Index)
    return Index == "Coins"
 end)
 print(Coins) --> The value of the coins
