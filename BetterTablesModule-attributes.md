@@ -2,6 +2,9 @@
 ***
 # BetterTablesModule.enum
 shows all BetterTable [enums](https://github.com/AngryPlaayer/BetterTables/wiki/Enums)
+
+# BetterTablesModule.Info
+returns info about BetterTablesModule such as the version, and changelog
 ***
 
 # BetterTablesModule:new(table)
