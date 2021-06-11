@@ -3,8 +3,8 @@
 ## Find the module [here](https://www.roblox.com/library/6938254120/BetterTables)!
 ***
 ### Learn More...
-[BetterTablesModule](https://github.com/AngryPlaayer/BetterTables/wiki/BetterTablesModule-attributes)
+[Main Module functions](https://github.com/AngryPlaayer/BetterTables/wiki/BetterTablesModule-attributes)
 
-[BetterTable](https://github.com/AngryPlaayer/BetterTables/wiki/BetterTable)
+[BetterTable object](https://github.com/AngryPlaayer/BetterTables/wiki/BetterTable)
 
 [Enumerations](https://github.com/AngryPlaayer/BetterTables/wiki/Enums)
