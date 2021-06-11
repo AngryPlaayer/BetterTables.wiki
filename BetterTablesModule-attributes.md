@@ -1,6 +1,7 @@
 
 ***
-### BetterTablesModule.enum -> shows all the enums for the BetterTableModule
+# BetterTablesModule.enum
+shows all BetterTable [enums](https://github.com/AngryPlaayer/BetterTables/wiki/Enums)
 ***
 
 # BetterTablesModule:new(table)
