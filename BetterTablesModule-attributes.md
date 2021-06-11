@@ -10,7 +10,7 @@ returns a BetterTable object with the table given
 local myTable = {'a','b','c'}
 local myBetterTable = BetterTableModule:new(myTable)
 ```
-**returns** `BetterTable`
+**returns** [BetterTable](https://github.com/AngryPlaayer/BetterTables/wiki/BetterTable)
 ***
 # BetterTablesModule:getBetterTables()
 returns all BetterTables that were created in that server
