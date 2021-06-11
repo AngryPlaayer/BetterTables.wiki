@@ -19,4 +19,4 @@ returns all BetterTables that were created in that server
 local BetterTables = BetterTablesModule:getBetterTables()
 for i,v in pairs(BetterTables) do --So on
 ```
-**returns** `table`
+**returns** [BetterTable](https://github.com/AngryPlaayer/BetterTables/wiki/BetterTable)
