@@ -1,1 +1,5 @@
-Welcome to the BetterTables wiki!
+## Welcome to the BetterTables wiki!
+
+***
+### Learn More...
+[BetterTablesModule](https://github.com/AngryPlaayer/BetterTables/wiki/BetterTablesModule-attributes)
